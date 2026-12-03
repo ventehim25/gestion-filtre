@@ -1392,6 +1392,13 @@ Marge brute ~40 % sur les pièces (ordre de grandeur : un filtre acheté 18 MAD 
 
 ---
 
+## 8.59 Pub réseaux hebdomadaire — OE640/1 (03/12/2026)
+- Kit publicitaire créé pour **OE640/1** (filtre à huile Filtron, Volkswagen Golf VI/VII et Polo V/VI 1.6 TDI diesel) — 8ᵉ produit traité après oe667-3, oe688-3, ap071-7, golf-7-4-filtres, oe688-1, op540-1, oe648-7. Référence et prix (achat 20 MAD / vente 34 MAD) sourcés dans `supabase/new_refs.sql` (ligne 164), compatibilité dans `supabase/compat_new.sql` (ligne 30, croisée avec `new_refs.sql` lignes 64/69/73/75 pour Golf VI/VII et Polo V/VI), équivalences dans `supabase/equivalents_mahle_purflux.sql`, `equivalents_mann_wix.sql`, `equivalents_mecafilter.sql` — aucune invention. Seat/Skoda cités dans le nom produit mais non confirmés en base : présentés uniquement comme info générale dans le kit, pas comme compatibilité.
+- Angle : prix choc + confiance (« la Golf ou la Polo diesel la plus vendue au Maroc, le filtre qu'elle mérite au prix qu'elle mérite »).
+- Fichiers : `docs/pub/oe640-1.md` (angle, scénario vidéo 9:16 FR+darija, variantes TikTok/Story, post FR+darija, hashtags, plan de publication) + `docs/pub/oe640-1-affiche.html` (affiche 9:16 autonome, charte FiltroPro).
+
+---
+
 # PAR OÙ JE COMMENCE LUNDI MATIN *(mis à jour le 18/11/2026)*
 
 *(Faits : protection de la base le 12/11, les 9 familles de pièces le 16/11 — plus jamais de SQL pour ajouter une catégorie.)*
