@@ -1399,6 +1399,13 @@ Marge brute ~40 % sur les pièces (ordre de grandeur : un filtre acheté 18 MAD 
 
 ---
 
+## 8.60 Pub réseaux hebdomadaire — PS979 (17/12/2026)
+- Kit publicitaire créé pour **PS979** (filtre à carburant Filtron, diesel 1.6 HDi/BlueHDi, Peugeot 208 I / 2008 I / 308 II / 3008 II et Citroën C4 II / C-Elysee) — 9ᵉ produit traité après oe667-3, oe688-3, ap071-7, golf-7-4-filtres, oe688-1, op540-1, oe648-7, oe640-1. Référence et prix (achat 21 MAD / vente 36 MAD) sourcés dans `supabase/new_refs.sql` (ligne 183), compatibilité dans `supabase/compat_new.sql` (lignes 72-76) — aucune invention.
+- Angle : qualité-garantie + prévention (« le petit filtre qui évite la grosse panne d'injection »).
+- Fichiers : `docs/pub/ps979.md` (angle, scénario vidéo 9:16 FR+darija, variantes TikTok/Story, post FR+darija, hashtags, plan de publication) + `docs/pub/ps979-affiche.html` (affiche 9:16 autonome, charte FiltroPro).
+
+---
+
 # PAR OÙ JE COMMENCE LUNDI MATIN *(mis à jour le 18/11/2026)*
 
 *(Faits : protection de la base le 12/11, les 9 familles de pièces le 16/11 — plus jamais de SQL pour ajouter une catégorie.)*
