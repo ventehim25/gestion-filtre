@@ -1407,6 +1407,13 @@ Marge brute ~40 % sur les pièces (ordre de grandeur : un filtre acheté 18 MAD 
 
 ---
 
+## 8.61 Pub réseaux hebdomadaire — AP029/1 (31/12/2026)
+- Kit publicitaire créé pour **AP029/1** (filtre à air Filtron, Peugeot 206 1.1/1.4/1.6/1.9D) — 10ᵉ produit traité après oe667-3, oe688-3, ap071-7, golf-7-4-filtres, oe688-1, op540-1, oe648-7, oe640-1, ps979. Référence et prix (achat 12 MAD / vente 20 MAD) sourcés dans `supabase/filtron_inserts.sql` — aucune invention.
+- Angle : prix choc + voiture populaire (« la 206, la voiture la plus répandue au Maroc — et son filtre à air à prix choc »).
+- Fichiers : `docs/pub/ap029-1.md` (angle, scénario vidéo 9:16 FR+darija, variantes TikTok/Story, post FR+darija, hashtags, plan de publication) + `docs/pub/ap029-1-affiche.html` (affiche 9:16 autonome, charte FiltroPro).
+
+---
+
 # PAR OÙ JE COMMENCE LUNDI MATIN *(mis à jour le 18/11/2026)*
 
 *(Faits : protection de la base le 12/11, les 9 familles de pièces le 16/11 — plus jamais de SQL pour ajouter une catégorie.)*
